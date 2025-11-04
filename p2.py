@@ -1,12 +1,22 @@
-a=90
-b=3.5
-c='suraj'
-d= True
-e=(a,b,c,d)
-f={'q':30,'h':6}
-l=[6,7,8,9]
-n=set([5,6,7,9])
-print(a,b,c,d,e,
+
+print("Hello, World!")
+
+name = "SURAJ"
+age = 21
+height = 1.68
+is_student = True
+
+print(f"My name is {name}, I am {age} years old, and {height} meters tall.")
+
+
+user_name = input("What is your name? ")
+print(f"Nice to meet you, {user_name}!")
+
+
+
+
+
+
       
 
 
